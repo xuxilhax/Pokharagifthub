@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pokhara Gift Hub</title><meta name="description" content="Demo shop · Sample products & prices · Order opens WhatsApp"><link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6ef;--surface:#fff;--text:#171016;--dim:#8a7d72;--border:#e7ddcf;--accent:#c6a15b;--plum:#171016;--burg:#5c1f2e;--alt:#f3ecdf}
+@media(prefers-color-scheme:dark){:root{--bg:#120c10;--surface:#1d141a;--text:#f5eee3;--dim:#b3a08d;--border:#382a30;--accent:#d4af6e;--alt:#241a20}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-system,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button{cursor:pointer;background:none;border:0;color:inherit;font:inherit;min-height:2.25rem}img{display:block;max-width:100%}input,select{font:inherit;color:var(--text)}
+.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase}.serif{font-family:"Cormorant Garamond",Georgia,serif}.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.rise{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+@keyframes mq{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.rise,.mq{animation:none}}
+.demo{background:#c6a15b;color:#171016;text-align:center;font-weight:600;padding:.5rem .75rem}
+header{position:sticky;top:0;z-index:40;background:#171016;color:#faf6ef}.hrow{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.75rem 1rem}
+nav{display:none;gap:1.5rem}@media(min-width:768px){nav{display:flex}}
+.btn{display:inline-block;padding:.875rem 1.5rem}.gold{background:#c6a15b;color:#171016;font-weight:600}.outline{border:1px solid rgba(250,246,239,.7);color:#faf6ef}
+.hero{position:relative;background:#171016;color:#faf6ef;overflow:hidden}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .in{position:relative;padding:5rem 1rem}@media(min-width:768px){.hero .in{padding:8rem 1rem}}
+h1{font-size:3.75rem;line-height:.95;margin:1rem 0 0;font-weight:500}@media(min-width:768px){h1{font-size:6rem}}h1 em,h2 em{color:#e8cf9a}
+.marquee{background:#5c1f2e;color:#f7e8d5;overflow:hidden;padding:.625rem 0}.mq{display:flex;white-space:nowrap;width:max-content;animation:mq 28s linear infinite}
+section{scroll-margin-top:4rem}.head{text-align:center;max-width:42rem;margin:0 auto}.head h2{font-size:2.25rem;margin:.5rem 0 0;font-weight:500}@media(min-width:768px){.head h2{font-size:3rem}}.dim{color:var(--dim)}
+.occ{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:2rem}@media(min-width:768px){.occ{grid-template-columns:repeat(3,1fr)}}
+.tile{position:relative;overflow:hidden;aspect-ratio:4/3;text-align:left;padding:0}.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}.tile:hover img{transform:scale(1.05)}
+.tile .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.1))}.tile .cap{position:absolute;left:.75rem;bottom:.75rem;color:#faf6ef}
+.dark{background:#171016;color:#faf6ef}.choice{border:1px solid rgba(198,161,91,.7);padding:.75rem 1.25rem;color:#faf6ef}.choice:hover{background:#c6a15b;color:#171016}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:2rem}@media(min-width:1024px){.grid{grid-template-columns:repeat(4,1fr);gap:1rem}}
+.card{background:var(--surface);border:1px solid var(--border);display:flex;flex-direction:column;position:relative;text-align:left}
+.card .ph{position:relative;padding:0}.card .ph img{aspect-ratio:4/5;width:100%;object-fit:cover}
+.badge{position:absolute;top:.5rem;left:.5rem;background:#171016;color:#e8cf9a;padding:.25rem .5rem;z-index:2}
+.heart{position:absolute;top:.5rem;right:.5rem;background:var(--surface);width:2.25rem;height:2.25rem;font-size:1.125rem;z-index:2;opacity:.95}
+.card .bd{padding:1rem;display:flex;flex-direction:column;gap:.25rem;flex:1}.card .nm{font-size:1.5rem;line-height:1.15;text-align:left;padding:0}
+.desc{font-size:.875rem;color:var(--dim);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.add{background:#171016;color:#faf6ef;padding:.625rem 1rem}@media(prefers-color-scheme:dark){.add{background:#d4af6e;color:#171016}}
+.chip{border:1px solid var(--border);padding:.625rem 1rem}.chip.on{background:#171016;color:#faf6ef;border-color:transparent}
+.under{background:transparent;border:0;border-bottom:1px solid var(--border);padding:.625rem 0;width:100%}select{background:var(--surface);border:1px solid var(--border);padding:.625rem .75rem}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);overflow-y:auto;display:none}.modal.open{display:block}
+.sheet{background:var(--bg);width:100%;max-width:56rem;margin:0 auto;max-height:94vh;overflow-y:auto}@media(min-width:640px){.sheet{margin:1rem auto}}
+.drawer{position:absolute;right:0;top:0;height:100%;width:100%;max-width:28rem;background:var(--bg);overflow-y:auto;display:flex;flex-direction:column}
+.opt{border:1px solid var(--border);padding:.625rem;text-align:left;width:100%}.opt.on{border-color:#c6a15b;background:var(--alt)}
+footer{background:#171016;color:#d8c9ae}.notice{color:#5c1f2e;padding-top:1rem}
+</style></head><body>
+<div class="demo label">Demo shop · Sample products &amp; prices · Order opens WhatsApp</div>
+<header><div class="wrap hrow">
+<button onclick="scrollTo({top:0,behavior:'smooth'})" aria-label="Pokhara Gift Hub home" style="text-align:left"><div class="serif" style="font-size:1.5rem;line-height:1">Pokhara Gift Hub</div><div class="label" style="color:#c6a15b;margin-top:.25rem">Pokhara, Nepal</div></button>
+<nav class="label" aria-label="Shop sections"><button onclick="go('shop')">Shop</button><button onclick="go('finder')">Gift Finder</button><button onclick="go('hamper')">Build a Hamper</button><button onclick="go('reminder')">Reminders</button></nav>
+<div style="display:flex;gap:.5rem"><button class="label" style="border:1px solid rgba(198,161,91,.6);padding:.5rem .75rem" onclick="showAdmin()" aria-label="Open shop admin">Admin</button>
+<button id="bagBtn" class="label gold" style="padding:.5rem 1rem" onclick="openBag()" aria-label="Open bag, 0 items">Bag</button></div></div></header>
+<main id="shopView">
+<section class="hero"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=1600&q=85&auto=format&fit=crop" alt="Black gift box tied with a gold ribbon">
+<div class="wrap in"><div class="label rise" style="color:#c6a15b">Pokhara · Gifting, elevated</div>
+<h1 class="serif rise">Give<br><em>beautifully.</em></h1>
+<p class="rise" style="margin-top:1.25rem;max-width:28rem;color:#e9dfcd">Hampers, flowers, keepsakes and sweet things — chosen in minutes, wrapped with intention, ordered on WhatsApp.</p>
+<div style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:.75rem"><button class="btn gold label" onclick="go('finder')">Find the perfect gift</button><button class="btn outline label" onclick="go('shop')">Browse the collection</button></div>
+<div class="label" style="margin-top:2.5rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;color:#d8c9ae"><span>Gift Finder quiz</span><span>Build your own hamper</span><span>Handwritten card designer</span></div></div></section>
+<div class="marquee" aria-hidden="true"><div class="mq label" id="mq"></div></div>
+<div class="wrap"><div id="notice" class="notice label" role="status"></div></div>
+
+<section class="wrap" style="padding:3.5rem 1rem"><div class="head"><div class="label" style="color:var(--accent)">Start with the moment</div><h2 class="serif">Shop by occasion</h2></div><div class="occ" id="occ"></div></section>
+
+<section id="finder" class="dark" style="padding:4rem 0"><div class="wrap"><div class="head"><div class="label" style="color:#c6a15b">The Gift Finder</div><h2 class="serif">Three questions. <em>One perfect gift.</em></h2></div>
+<div id="quiz" style="max-width:36rem;margin:2.5rem auto 0"></div><div id="quizRes"></div></div></section>
+
+<section id="shop" class="wrap" style="padding:4rem 1rem"><div class="head"><div class="label" style="color:var(--accent)">The collection</div><h2 class="serif">Gifts worth giving</h2><p class="dim" style="margin-top:.75rem">Tap any gift to choose wrapping and design a handwritten card before it goes in your bag.</p></div>
+<div style="margin-top:2.5rem;display:grid;gap:.75rem" id="controls">
+<label><span class="label dim">Search gifts</span><input id="q" class="under" placeholder="Roses, hamper, candle…" aria-label="Search gifts" oninput="renderShop()"></label>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap"><select id="occF" aria-label="Filter by occasion" onchange="renderShop()"></select>
+<select id="sortF" aria-label="Sort gifts" onchange="renderShop()"><option value="featured">Signature first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem;align-items:center" id="chips"></div>
+<div id="grid" class="grid"></div><div id="empty"></div></section>
+
+<section id="hamper" style="background:var(--alt);padding:4rem 0"><div class="wrap"><div class="head"><div class="label" style="color:var(--accent)">Only here</div><h2 class="serif">Build your own hamper</h2><p class="dim" style="margin-top:.75rem">Choose a box, fill it with their favourites, and watch it come together. We arrange, wrap and ribbon it.</p></div>
+<div id="hamperUI" style="display:grid;gap:2rem;margin-top:2.5rem"></div></div></section>
+
+<section id="reminder" class="wrap" style="padding:4rem 1rem"><div class="head"><div class="label" style="color:var(--accent)">Never miss a moment</div><h2 class="serif">Gift reminders</h2><p class="dim" style="margin-top:.75rem">Save the dates that matter. This page counts down for you — saved on this device.</p></div>
+<form onsubmit="saveReminder(event)" style="max-width:42rem;margin:2rem auto 0;display:grid;gap:.75rem">
+<label><span class="label dim">Their name</span><input id="rName" class="under" placeholder="e.g. Aama" aria-label="Their name"></label>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap"><label><span class="label dim">Occasion</span><br><select id="rOcc" aria-label="Reminder occasion"></select></label>
+<label><span class="label dim">Date</span><br><input id="rDate" type="date" aria-label="Occasion date" style="background:transparent;border:0;border-bottom:1px solid var(--border);padding:.625rem 0"></label>
+<button class="add label" style="padding:.75rem 1.25rem;align-self:end">Save reminder</button></div></form>
+<div id="rErr" role="alert" style="text-align:center;margin-top:.75rem;color:#5c1f2e;font-size:.875rem"></div><div id="rList" style="max-width:42rem;margin:2rem auto 0"></div></section>
+
+<section style="border-top:1px solid var(--border)"><div class="wrap" style="padding:3.5rem 1rem;display:grid;gap:2rem" id="why"></div></section>
+</main>
+<div id="adminView" style="display:none"><div class="wrap" style="padding:1.25rem 1rem;display:flex;justify-content:space-between;align-items:start;gap:1rem"><div><div class="label" style="color:var(--accent)">Shop admin</div><h1 class="serif" style="font-size:2.25rem">Pokhara Gift Hub</h1></div>
+<button class="label" style="border:1px solid var(--border);padding:.625rem 1rem" onclick="hideAdmin()">← Back to shop</button></div>
+<div class="wrap" style="padding-bottom:4rem"><div style="border:1px solid var(--border);background:var(--surface);padding:1.5rem">This admin is for the shop owner. Product, price and WhatsApp-number editing unlocks for the owner account — customers only see the shop.</div></div></div>
+
+<footer id="foot"><div class="wrap" style="padding:3rem 1rem;display:grid;gap:2rem">
+<div><div class="serif" style="font-size:1.875rem;color:#faf6ef">Pokhara Gift Hub</div><div class="label" style="color:#c6a15b;margin-top:.25rem">Pokhara, Nepal</div></div>
+<div class="label" style="display:flex;flex-direction:column;align-items:flex-start;gap:.75rem"><button onclick="go('shop')">Shop</button><button onclick="go('finder')">Gift Finder</button><button onclick="go('hamper')">Build a Hamper</button></div>
+<p style="font-size:.875rem;margin:0">Demo website prepared for Pokhara Gift Hub. Products, prices and the WhatsApp number shown are samples — real details can be added in Admin in minutes.</p></div></footer>
+
+<div id="detail" class="modal" role="dialog" aria-modal="true"></div>
+<div id="bag" class="modal" role="dialog" aria-modal="true" aria-label="Your gift bag"></div>
+
+<script>
+const WA='9779800000000',OCC=['Birthday','Anniversary','Wedding','Thank You','Corporate','Just Because'];
+const IMG={hamper:'photo-1513201099705-a9746e1e201f',roses:'photo-1494972308805-463bc619d34e',chocolates:'photo-1549007994-cb92caebd54b',candle:'photo-1602874801007-bd458bb1b8b6',perfume:'photo-1541643600914-78b084683601',teddy:'photo-1559454403-b8fb88521f11',mug:'photo-1514228742587-6b1558fcca3d',frame:'photo-1513519245088-0e12902e5a38',cake:'photo-1464349095431-e9a21285b5f3',plant:'photo-1485955900006-10f4d324d411',jewellery:'photo-1515562141207-7a88fb7ce338',wallet:'photo-1627123424574-724758594e93',dryfruits:'photo-1596591606975-97ee5cef3a1e'};
+const img=(k,w=800)=>`https://images.unsplash.com/${IMG[k]||IMG.hamper}?w=${w}&q=80&auto=format&fit=crop`;
+const P=[
+{id:1,name:'The Signature Hamper',price:5499,cat:'Hampers',im:'hamper',feat:1,desc:'Our grandest gesture — curated treats, keepsakes and finishing touches arranged in a keepsake basket.',occ:'Anniversary,Wedding,Corporate,Thank You',rec:'Her,Him,Parents,Corporate'},
+{id:2,name:'Velvet Rose Bouquet',price:2499,cat:'Flowers',im:'roses',feat:1,desc:'Deep red roses, hand-tied and wrapped for the moment words are not enough.',occ:'Anniversary,Birthday,Just Because',rec:'Her,Parents'},
+{id:3,name:'Artisan Chocolate Box',price:1899,cat:'Sweet',im:'chocolates',feat:1,desc:'Hand-finished pralines in a ribbon-tied box. Sweet, considered, unforgettable.',occ:'Birthday,Thank You,Just Because,Corporate',rec:'Her,Him,Friend,Corporate'},
+{id:4,name:'Noir Scented Candle',price:1299,cat:'Home & Living',im:'candle',desc:'A slow-burning candle for quiet evenings and warm rooms.',occ:'Birthday,Thank You,Just Because',rec:'Her,Friend,Parents'},
+{id:5,name:'Essence Perfume',price:3999,cat:'Beauty',im:'perfume',feat:1,desc:'An elegant fragrance presented like jewellery — for someone who notices detail.',occ:'Anniversary,Birthday',rec:'Her,Him'},
+{id:6,name:'Keepsake Teddy & Roses',price:1799,cat:'Keepsakes',im:'teddy',desc:'Soft, sentimental and impossible not to smile at.',occ:'Birthday,Anniversary,Just Because',rec:'Her,Friend'},
+{id:7,name:'Stoneware Coffee Mug',price:899,cat:'Home & Living',im:'mug',desc:'A weighty, beautiful mug for slow mornings. Add their name in the card.',occ:'Birthday,Thank You,Corporate',rec:'Him,Friend,Corporate'},
+{id:8,name:'Memory Photo Frame',price:1499,cat:'Keepsakes',im:'frame',desc:'Turn one favourite photograph into the gift they keep on their desk forever.',occ:'Anniversary,Wedding,Birthday',rec:'Her,Him,Parents,Friend'},
+{id:9,name:'Celebration Cake',price:2199,cat:'Sweet',im:'cake',desc:'An elegant celebration cake, finished to order for their day.',occ:'Birthday,Anniversary,Wedding',rec:'Her,Him,Friend,Parents'},
+{id:10,name:'Potted Green Plant',price:1199,cat:'Home & Living',im:'plant',desc:'A living gift that keeps growing long after the occasion.',occ:'Thank You,Just Because,Corporate',rec:'Parents,Friend,Corporate'},
+{id:11,name:'Keepsake Jewellery Box',price:2899,cat:'Keepsakes',im:'jewellery',desc:'A lined wooden box for the pieces she treasures most.',occ:'Anniversary,Wedding,Birthday',rec:'Her,Parents'},
+{id:12,name:'Heritage Leather Wallet',price:2299,cat:'For Him',im:'wallet',desc:'Full-grain feel, clean stitching, presented in a gift box.',occ:'Birthday,Anniversary,Thank You',rec:'Him,Parents'},
+{id:13,name:'Royal Dry Fruits Box',price:3299,cat:'Hampers',im:'dryfruits',feat:1,desc:'Premium nuts and dry fruits, compartmented and ribbon-tied for festive giving.',occ:'Wedding,Corporate,Thank You,Anniversary',rec:'Parents,Corporate,Him,Her'}];
+const rs=n=>'Rs. '+n.toLocaleString('en-IN'),$=id=>document.getElementById(id);
+let wish=JSON.parse(localStorage.getItem('pgh-wish')||'[]'),bag=[],cat='All',wishOnly=false,maxP=6000;
+const go=id=>$(id).scrollIntoView({behavior:'smooth'});
+$('mq').innerHTML=[0,1].map(()=>`<span>${OCC.concat(OCC).map(o=>o+' &nbsp;✦&nbsp; ').join('')}</span>`).join('');
+const tileIm={Birthday:'cake',Anniversary:'roses',Wedding:'hamper','Thank You':'plant',Corporate:'dryfruits','Just Because':'teddy'};
+$('occ').innerHTML=OCC.map(o=>`<button class="tile" aria-label="Shop gifts for ${o}" onclick="occGo('${o}')"><img src="${img(tileIm[o])}" alt=""><span class="ov"></span><span class="cap"><span class="serif" style="font-size:1.5rem">${o}</span><br><span class="label" style="color:#e8cf9a">Discover →</span></span></button>`).join('');
+function occGo(o){$('occF').value=o;renderShop();go('shop')}
+$('occF').innerHTML='<option>All occasions</option>'+OCC.map(o=>`<option>${o}</option>`).join('');
+$('rOcc').innerHTML=OCC.map(o=>`<option>${o}</option>`).join('');
+function card(p,why,best){const w=wish.includes(p.id);return `<article class="card">${best?'<span class="badge label" style="top:-.75rem;left:.75rem;background:#c6a15b;color:#171016;font-weight:600">Best match</span>':''}
+<button class="ph" aria-label="View ${p.name}" onclick="openDetail(${p.id})"><img loading="lazy" src="${img(p.im)}" alt="${p.name}">${p.feat?'<span class="badge label">Signature</span>':''}</button>
+<button class="heart" aria-label="${w?'Remove':'Save'} ${p.name} ${w?'from':'to'} wishlist" aria-pressed="${w}" onclick="toggleWish(${p.id})">${w?'♥':'♡'}</button>
+<div class="bd"><span class="label dim">${p.cat}</span><button class="nm serif" onclick="openDetail(${p.id})">${p.name}</button><span class="desc">${p.desc}</span>
+${why?`<span class="label" style="color:#e8cf9a;margin-top:.5rem">${why}</span>`:''}
+<div style="margin-top:auto;padding-top:.75rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem"><span class="serif" style="font-size:1.25rem">${rs(p.price)}</span>
+<button class="add label" aria-label="Add ${p.name} to bag" onclick="addBag('${p.name.replace(/'/g,"\\'")}','Classic wrap',${p.price},'${p.im}',1)">Add to bag</button></div></div></article>`}
+function toggleWish(id){wish=wish.includes(id)?wish.filter(x=>x!==id):[...wish,id];localStorage.setItem('pgh-wish',JSON.stringify(wish));renderShop()}
+function renderChips(){const cats=['All',...new Set(P.map(p=>p.cat))];
+$('chips').innerHTML=cats.map(c=>`<button class="chip label ${cat===c&&!wishOnly?'on':''}" aria-label="Show ${c} gifts" onclick="cat='${c}';wishOnly=false;renderShop()">${c}</button>`).join('')
++`<button class="chip label" style="${wishOnly?'background:#5c1f2e;color:#fff;border-color:transparent':''}" aria-label="Show wishlist only" onclick="wishOnly=!wishOnly;renderShop()">♥ Wishlist (${wish.length})</button>
+<span style="margin-left:auto" class="label dim">Up to ${rs(maxP)}</span><input type="range" min="800" max="6000" step="100" value="${maxP}" aria-label="Maximum price" style="accent-color:#c6a15b" oninput="maxP=+this.value;renderShop()">`}
+function renderShop(){renderChips();const q=$('q').value.toLowerCase(),o=$('occF').value,s=$('sortF').value;
+let list=P.filter(p=>(cat==='All'||p.cat===cat)&&(o==='All occasions'||p.occ.split(',').includes(o))&&p.price<=maxP&&(!wishOnly||wish.includes(p.id))&&(!q||(p.name+' '+p.cat+' '+p.desc).toLowerCase().includes(q)));
+if(s==='low')list=[...list].sort((a,b)=>a.price-b.price);else if(s==='high')list=[...list].sort((a,b)=>b.price-a.price);else list=[...list].sort((a,b)=>(b.feat||0)-(a.feat||0));
+$('grid').innerHTML=list.map(p=>card(p)).join('');
+$('empty').innerHTML=list.length?'':`<div style="text-align:center;padding:4rem 0"><div class="serif" style="font-size:1.875rem">Nothing matches — yet.</div><p class="dim">Try a wider budget, or let the Gift Finder choose for you.</p><button class="label" style="text-decoration:underline" onclick="go('finder')">Open Gift Finder</button></div>`}
+/* Finder */
+let step=0,who='',focc='',budget=0;
+const QS=[['Who is it for?',['Her','Him','Parents','Friend','Corporate']],['What is the occasion?',OCC],['What is your budget?',[['Under Rs. 1,500',1500],['Rs. 1,500 – 3,000',3000],['Rs. 3,000 – 5,000',5000],['No limit, only the best',999999]]]];
+function renderQuiz(){if(step>2){$('quiz').innerHTML='';const scored=P.map(p=>{let sc=0,why=[];if(p.rec.split(',').includes(who)){sc+=3;why.push('Chosen for '+who.toLowerCase())}if(p.occ.split(',').includes(focc)){sc+=3;why.push('Perfect for '+focc.toLowerCase())}if(p.price<=budget){sc+=2;why.push('Within your budget')}if(p.feat)sc+=1;return{p,sc,why}}).sort((a,b)=>b.sc-a.sc).slice(0,3);
+$('quizRes').innerHTML=`<div class="label" style="text-align:center;color:#d8c9ae;margin-top:2rem">For ${who} · ${focc}</div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${scored.map((s,i)=>card(s.p,s.why.join(' · '),i===0)).join('')}</div><div style="text-align:center"><button class="label" style="text-decoration:underline;margin-top:2rem;color:#d8c9ae" onclick="step=0;who=focc='';renderQuiz()">Start again</button></div>`;return}
+$('quizRes').innerHTML='';const[q,opts]=QS[step];
+$('quiz').innerHTML=`<div style="display:flex;gap:.5rem;margin-bottom:1.5rem">${[0,1,2].map(i=>`<span style="height:1px;flex:1;background:${i<=step?'#c6a15b':'rgba(255,255,255,.25)'}"></span>`).join('')}</div>
+<div class="serif" style="font-size:1.875rem;text-align:center">${q}</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:.625rem;margin-top:1.5rem">${opts.map(o=>{const v=Array.isArray(o)?o[0]:o;return `<button class="choice label" aria-label="Choose ${v}" onclick="pick('${v.replace(/'/g,"\\'")}',${Array.isArray(o)?o[1]:0})">${v}</button>`}).join('')}</div>
+${step>0?'<div style="text-align:center"><button class="label" style="text-decoration:underline;margin-top:1.5rem;color:#d8c9ae" onclick="step--;renderQuiz()">← Back</button></div>':''}`}
+function pick(v,b){if(step===0)who=v;else if(step===1)focc=v;else budget=b;step++;renderQuiz()}
+/* Detail */
+let cur=null,wrapSel=1,cardStyle='ivory',qty=1;
+const WRAPS=[['Classic wrap',0],['Premium gold wrap',299],['Luxury keepsake box',599]];
+function openDetail(id){cur=P.find(p=>p.id===id);wrapSel=1;cardStyle='ivory';qty=1;renderDetail();$('detail').classList.add('open')}
+function renderDetail(){const p=cur,total=(p.price+WRAPS[wrapSel][1])*qty;
+const cs={ivory:'background:#faf6ef;color:#171016',noir:'background:#171016;color:#f5eee3',burgundy:'background:#5c1f2e;color:#f7e8d5'}[cardStyle];
+$('detail').innerHTML=`<div class="sheet"><div style="position:sticky;top:0;background:var(--bg);padding:.75rem 1rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;z-index:2"><span class="label">${p.cat}</span><button class="label" style="border:1px solid var(--border);padding:.5rem .75rem" aria-label="Close product details" onclick="closeDetail()">Close ✕</button></div>
+<div style="display:grid" id="dGrid"><img src="${img(p.im,1000)}" alt="${p.name}" style="width:100%;height:18rem;object-fit:cover">
+<div style="padding:1.25rem"><h3 class="serif" style="font-size:2.25rem;margin:0">${p.name}</h3><div class="serif" style="font-size:1.5rem;margin-top:.25rem">${rs(p.price)}</div>
+<p class="dim" style="margin-top:.75rem">${p.desc}</p><div class="label dim" style="margin-top:1rem">For: ${p.rec.split(',').join(' · ')}</div><div class="label dim" style="margin-top:.25rem">Occasions: ${p.occ.split(',').join(' · ')}</div>
+<div class="label" style="margin:1.5rem 0 .5rem">Choose wrapping</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem">
+${WRAPS.map((w,i)=>`<button class="opt ${i===wrapSel?'on':''}" aria-label="${w[0]}, ${w[1]?'plus '+rs(w[1]):'free'}" onclick="wrapSel=${i};renderDetail()"><span style="font-size:.875rem;font-weight:500">${w[0]}</span><br><span class="label dim">${w[1]?'+'+rs(w[1]):'Free'}</span></button>`).join('')}</div>
+<div class="label" style="margin:1.5rem 0 .5rem">Design the gift card</div><div style="display:flex;gap:.5rem">${['ivory','noir','burgundy'].map(s=>`<button class="label" style="border:1px solid ${s===cardStyle?'#c6a15b':'var(--border)'};padding:.5rem .75rem;text-transform:capitalize" aria-label="${s} card style" onclick="cardStyle='${s}';renderDetail()">${s}</button>`).join('')}</div>
+<div style="padding:1.25rem;text-align:center;border:1px solid rgba(198,161,91,.6);margin-top:.75rem;${cs}"><div class="label" style="opacity:.7">Pokhara Gift Hub</div>
+<div class="serif" style="font-size:1.5rem;margin-top:.75rem">Dear <span id="pvTo">…</span>,</div>
+<div class="serif" style="font-style:italic;font-size:1.25rem;margin-top:.25rem;min-height:1.75rem" id="pvMsg">Your message appears here, handwritten by us.</div>
+<div class="serif" style="font-size:1.25rem;margin-top:.75rem">— <span id="pvFrom">With love</span></div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:.75rem">
+<label><span class="label dim">To</span><input id="cTo" class="under" maxlength="40" aria-label="Card recipient" oninput="pv()"></label>
+<label><span class="label dim">From</span><input id="cFrom" class="under" maxlength="40" aria-label="Card sender" oninput="pv()"></label></div>
+<label style="display:block;margin-top:.75rem"><span class="label dim">Message</span><input id="cMsg" class="under" maxlength="120" placeholder="Happy birthday! You deserve the world." aria-label="Card message" oninput="pv()"></label>
+<div style="display:flex;gap:.75rem;margin-top:1.5rem"><div style="border:1px solid var(--border);display:flex;align-items:center"><button style="width:2.5rem" onclick="qty=Math.max(1,qty-1);renderDetail()">−</button><span style="width:2rem;text-align:center">${qty}</span><button style="width:2.5rem" onclick="qty=Math.min(20,qty+1);renderDetail()">+</button></div>
+<button class="add label" style="flex:1;font-weight:600" aria-label="Add ${p.name} to bag for ${rs(total)}" onclick="addDetail()">Add to bag · ${rs(total)}</button></div>
+</div></div></div>`;
+if(innerWidth>=768)$('dGrid').style.gridTemplateColumns='1fr 1fr'}
+function pv(){$('pvTo').textContent=$('cTo').value||'…';$('pvMsg').textContent=$('cMsg').value||'Your message appears here, handwritten by us.';$('pvFrom').textContent=$('cFrom').value||'With love'}
+function closeDetail(){$('detail').classList.remove('open')}
+function addDetail(){const p=cur,to=$('cTo').value,from=$('cFrom').value,msg=$('cMsg').value;
+let d=WRAPS[wrapSel][0];if(to||msg)d+=` · Card: “${msg||'With love'}”${to?' to '+to:''}${from?' from '+from:''}`;
+addBag(p.name,d,p.price+WRAPS[wrapSel][1],p.im,qty,true);closeDetail();openBag()}
+/* Hamper */
+const BOXES=[['Petite Box',3,499],['Classic Box',5,899],['Grand Box',8,1499]];let box=1,picks=[];
+function renderHamper(){const[name,slots,bp]=BOXES[box],total=bp+picks.reduce((s,id)=>s+P.find(p=>p.id===id).price,0);
+$('hamperUI').innerHTML=`<div><div class="label dim">1 · Choose your box</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.75rem">
+${BOXES.map((b,i)=>`<button aria-label="Choose ${b[0]}, holds ${b[1]} items, ${rs(b[2])}" onclick="box=${i};picks=picks.slice(0,${b[1]});renderHamper()" style="border:1px solid ${i===box?'#c6a15b':'var(--border)'};padding:.75rem;text-align:left;${i===box?'background:#171016;color:#faf6ef':'background:var(--surface)'}"><span class="serif" style="font-size:1.25rem">${b[0]}</span><br><span class="label" style="opacity:.7">${b[1]} items · ${rs(b[2])}</span></button>`).join('')}</div>
+<div class="label dim" style="margin-top:1.75rem">2 · Fill it (${picks.length}/${slots})</div>
+<div style="display:grid;gap:.5rem;margin-top:.75rem;max-height:24rem;overflow-y:auto;padding-right:.25rem" id="pickGrid">
+${P.map(p=>{const on=picks.includes(p.id);return `<button aria-label="${on?'Remove':'Add'} ${p.name} ${on?'from':'to'} hamper" onclick="togglePick(${p.id})" style="display:flex;gap:.75rem;align-items:center;border:1px solid ${on?'#c6a15b':'var(--border)'};padding:.5rem;background:var(--surface);text-align:left"><img src="${img(p.im,200)}" alt="" style="width:3rem;height:3rem;object-fit:cover"><span style="flex:1;min-width:0"><span style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.875rem;font-weight:500">${p.name}</span><span class="label dim">${rs(p.price)}</span></span><span>${on?'✓':'+'}</span></button>`}).join('')}</div></div>
+<div style="background:#171016;color:#faf6ef;padding:1.5rem;display:flex;flex-direction:column"><div class="label" style="color:#c6a15b">Your ${name}</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:1rem">${Array.from({length:slots},(_,i)=>picks[i]?`<img src="${img(P.find(p=>p.id===picks[i]).im,300)}" alt="" style="aspect-ratio:1;width:100%;object-fit:cover;border:1px solid #c6a15b">`:`<span style="aspect-ratio:1;border:1px dashed rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.4);font-size:1.25rem">+</span>`).join('')}</div>
+<div style="margin-top:1.25rem;font-size:.875rem;color:#e9dfcd;display:grid;gap:.375rem"><div style="display:flex;justify-content:space-between"><span>${name} &amp; wrapping</span><span>${rs(bp)}</span></div>
+${picks.map(id=>{const p=P.find(x=>x.id===id);return `<div style="display:flex;justify-content:space-between;gap:1rem"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.name}</span><span>${rs(p.price)}</span></div>`}).join('')}</div>
+<div style="margin-top:auto;padding-top:1.5rem"><div style="border-top:1px solid rgba(255,255,255,.2);padding-top:1rem;display:flex;justify-content:space-between;align-items:baseline"><span class="label">Hamper total</span><span class="serif" style="font-size:2.25rem">${rs(total)}</span></div>
+<button class="gold label" style="width:100%;padding:1rem;margin-top:1rem;${picks.length?'':'opacity:.4'}" ${picks.length?'':'disabled'} aria-label="Add this hamper to bag" onclick="addHamper()">${picks.length?'Add hamper to bag':'Add at least one item'}</button></div></div>`;
+if(innerWidth>=640)$('pickGrid').style.gridTemplateColumns='1fr 1fr';if(innerWidth>=1024)$('hamperUI').style.gridTemplateColumns='1fr 1fr'}
+function togglePick(id){const slots=BOXES[box][1];if(picks.includes(id))picks=picks.filter(x=>x!==id);else if(picks.length<slots)picks.push(id);renderHamper()}
+function addHamper(){const[name,,bp]=BOXES[box],total=bp+picks.reduce((s,id)=>s+P.find(p=>p.id===id).price,0);
+addBag('Custom '+name,picks.map(id=>P.find(p=>p.id===id).name).join(', '),total,'hamper',1,true);openBag()}
+/* Reminders */
+let rems=JSON.parse(localStorage.getItem('pgh-reminders')||'[]');
+function saveReminder(e){e.preventDefault();const n=$('rName').value.trim(),d=$('rDate').value;
+if(!n||!d){$('rErr').textContent='Add their name and the date so we can count down for you.';return}$('rErr').textContent='';
+rems=[...rems,{name:n,occasion:$('rOcc').value,date:d}].sort((a,b)=>a.date.localeCompare(b.date));localStorage.setItem('pgh-reminders',JSON.stringify(rems));$('rName').value='';$('rDate').value='';renderRems()}
+function renderRems(){$('rList').innerHTML=rems.length?`<div style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)">${rems.map((r,i)=>{const days=Math.round((new Date(r.date+'T00:00')-new Date(new Date().toDateString()))/864e5);
+return `<div style="padding:.875rem 0;display:flex;gap:.75rem;align-items:center;border-bottom:1px solid var(--border)"><span class="serif" style="font-size:1.5rem;flex:1">${r.name} <span class="dim" style="font-size:1rem">· ${r.occasion} · ${r.date}</span></span><span class="label" style="color:#5c1f2e">${days<0?'Passed':days===0?'Today!':days+' days left'}</span><button class="label" style="text-decoration:underline" aria-label="Delete reminder for ${r.name}" onclick="rems.splice(${i},1);localStorage.setItem('pgh-reminders',JSON.stringify(rems));renderRems()">Delete</button></div>`}).join('')}</div>`:''}
+/* Why */
+$('why').innerHTML=[['Wrapped like it matters','Every order leaves ribbon-tied with your card inside — never a plain plastic bag.'],['Ordered in one tap','Your bag becomes a ready WhatsApp message. No account, no checkout maze.'],['Made for Pokhara','A local gift studio in Pokhara, Nepal — ask us anything on WhatsApp before you decide.']]
+.map(w=>`<div><div style="color:#c6a15b">✦</div><h3 class="serif" style="font-size:1.875rem;margin:.5rem 0 0">${w[0]}</h3><p class="dim" style="margin-top:.5rem">${w[1]}</p></div>`).join('');
+if(innerWidth>=768){$('why').style.gridTemplateColumns='repeat(3,1fr)';document.querySelector('footer .wrap').style.gridTemplateColumns='repeat(3,1fr)'}
+/* Bag */
+let delivery=true;
+function addBag(title,detail,price,im,q=1,silent){const k=title+'|'+detail,f=bag.find(b=>b.k===k);if(f)f.qty+=q;else bag.push({k,title,detail,price,im,qty:q});
+const n=bag.reduce((s,b)=>s+b.qty,0);$('bagBtn').textContent=n?`Bag (${n})`:'Bag';$('bagBtn').setAttribute('aria-label',`Open bag, ${n} items`);
+if(!silent)$('notice').textContent=title+' added to your bag.'}
+function openBag(){renderBag();$('bag').classList.add('open')}
+function renderBag(){const sub=bag.reduce((s,b)=>s+b.price*b.qty,0),fee=bag.length&&delivery?200:0,total=sub+fee;
+$('bag').innerHTML=`<div class="drawer"><div style="position:sticky;top:0;background:var(--bg);padding:.75rem 1rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;z-index:2"><span class="serif" style="font-size:1.875rem">Your bag</span><button class="label" style="border:1px solid var(--border);padding:.5rem .75rem" aria-label="Close bag" onclick="document.getElementById('bag').classList.remove('open')">Close ✕</button></div>
+<div style="padding:1rem;flex:1">${bag.length?`<ul style="list-style:none;margin:0;padding:0">${bag.map((b,i)=>`<li style="padding:.75rem 0;display:flex;gap:.75rem;border-bottom:1px solid var(--border)"><img src="${img(b.im,200)}" alt="" style="width:4rem;height:4rem;object-fit:cover"><div style="flex:1;min-width:0"><div style="font-weight:500">${b.title}</div><div class="desc">${b.detail}</div>
+<div style="display:flex;gap:.75rem;align-items:center;margin-top:.375rem"><button style="border:1px solid var(--border);width:2rem" onclick="chg(${i},-1)">−</button><span>${b.qty}</span><button style="border:1px solid var(--border);width:2rem" onclick="chg(${i},1)">+</button><button class="label" style="text-decoration:underline" onclick="bag.splice(${i},1);syncBag()">Remove</button><span class="serif" style="font-size:1.25rem;margin-left:auto">${rs(b.price*b.qty)}</span></div></div></li>`).join('')}</ul>
+<div class="label" style="margin:1.5rem 0 .5rem">How will you receive it?</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:.5rem">
+<button class="opt ${delivery?'on':''}" aria-label="Delivery in Pokhara, 200 rupees" onclick="delivery=true;renderBag()">Delivery<br><span class="label dim">Pokhara · Rs. 200</span></button>
+<button class="opt ${!delivery?'on':''}" aria-label="Store pickup, free" onclick="delivery=false;renderBag()">Store pickup<br><span class="label dim">Free</span></button></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.25rem">
+<label><span class="label dim">Your name</span><input id="oName" class="under"></label>
+<label><span class="label dim">WhatsApp number</span><input id="oPhone" class="under" inputmode="tel" placeholder="98XXXXXXXX" aria-label="Your WhatsApp number"></label></div>
+<div id="oErr" role="alert" style="margin-top:.75rem;font-size:.875rem;color:#5c1f2e"></div>
+<dl style="margin:1.5rem 0 0;border-top:1px solid var(--border);padding-top:1rem;display:grid;gap:.375rem">
+<div style="display:flex;justify-content:space-between"><dt>Subtotal</dt><dd style="margin:0">${rs(sub)}</dd></div>
+<div style="display:flex;justify-content:space-between"><dt>Delivery</dt><dd style="margin:0">${fee?rs(fee):'Free'}</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline"><dt>Total</dt><dd class="serif" style="margin:0;font-size:1.875rem">${rs(total)}</dd></div></dl>`
+:`<div style="text-align:center;padding:3.5rem 0"><div class="serif" style="font-size:1.875rem">Your bag is empty.</div><p class="dim" style="margin-top:.5rem">Beautiful things are waiting in the collection.</p><button class="label" style="text-decoration:underline;margin-top:1rem" onclick="document.getElementById('bag').classList.remove('open');go('shop')">Browse gifts</button></div>`}
+</div>${bag.length?`<div style="position:sticky;bottom:0;background:var(--bg);padding:1rem;border-top:1px solid var(--border)"><button class="label" style="width:100%;background:#1faa55;color:#fff;padding:1rem;font-weight:600" aria-label="Order on WhatsApp, total ${rs(total)}" onclick="order()">Order on WhatsApp · ${rs(total)}</button>
+<p class="dim" style="text-align:center;font-size:.875rem;margin:.5rem 0 0">Opens WhatsApp with your order ready to send. Pay after the shop confirms.</p></div>`:''}</div>`}
+function chg(i,d){bag[i].qty+=d;if(bag[i].qty<1)bag.splice(i,1);syncBag()}
+function syncBag(){const n=bag.reduce((s,b)=>s+b.qty,0);$('bagBtn').textContent=n?`Bag (${n})`:'Bag';renderBag()}
+function order(){const name=$('oName').value.trim(),phone=$('oPhone').value.trim();
+if(!bag.length){$('oErr').textContent='Your bag is empty — add a gift first.';return}
+if(!name||phone.replace(/\D/g,'').length<7){$('oErr').textContent='Add your name and WhatsApp number so the shop can confirm your order.';return}
+const sub=bag.reduce((s,b)=>s+b.price*b.qty,0),fee=delivery?200:0,total=sub+fee;
+const msg=`Namaskar Pokhara Gift Hub! I would like to order:\n\n${bag.map(b=>`• ${b.qty} × ${b.title} — ${rs(b.price*b.qty)}\n  ${b.detail}`).join('\n')}\n\n${delivery?'Delivery in Pokhara: Rs. 200':'Store pickup'}\nTotal: ${rs(total)}\n\nName: ${name}\nPhone: ${phone}`;
+window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank')}
+function showAdmin(){$('shopView').style.display='none';$('foot').style.display='none';$('adminView').style.display='block';scrollTo(0,0)}
+function hideAdmin(){$('shopView').style.display='';$('foot').style.display='';$('adminView').style.display='none'}
+renderShop();renderQuiz();renderHamper();renderRems();
+</script></body></html>
